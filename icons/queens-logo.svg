@@ -1,0 +1,35 @@
+<svg width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+  <!-- Queen's University Official Shield -->
+  <defs>
+    <linearGradient id="shieldGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#002452;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#002452;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#b90e31;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Main shield shape -->
+  <path d="M12 1.5L21 5.5V12C21 17.5 16.5 22 12 22C7.5 22 3 17.5 3 12V5.5L12 1.5Z" 
+        fill="url(#shieldGradient)" 
+        stroke="#fabd0f" 
+        stroke-width="0.3"/>
+  
+  <!-- Inner shield border -->
+  <path d="M12 3L19.5 6.5V12C19.5 16.5 16 20 12 20C8 20 4.5 16.5 4.5 12V6.5L12 3Z" 
+        fill="none" 
+        stroke="#fabd0f" 
+        stroke-width="0.2"/>
+  
+  <!-- Crown at top -->
+  <path d="M8 7L9.5 5.5L12 7L14.5 5.5L16 7V8.5L14.5 8L12 8.5L9.5 8L8 8.5V7Z" 
+        fill="#fabd0f"/>
+  
+  <!-- Central cross -->
+  <rect x="11" y="10" width="2" height="6" fill="#fabd0f"/>
+  <rect x="8" y="12" width="8" height="2" fill="#fabd0f"/>
+  
+  <!-- Bottom text area -->
+  <rect x="9" y="15" width="6" height="2" fill="#fabd0f" opacity="0.8"/>
+  <text x="12" y="16.5" font-family="serif" font-size="3" font-weight="bold" 
+        text-anchor="middle" fill="#002452">QU</text>
+</svg>

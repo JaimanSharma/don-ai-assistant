@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "Don AI Assistant",
+  "version": "1.0",
+  "description": "Chat with AI while viewing any webpage - get contextual help based on the page you're on",
+  "permissions": [
+    "activeTab",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://api.openai.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Don AI Assistant"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["chat.html", "chat.js", "popup.css", "QueensuLogo-removebg-preview.png"],
+      "matches": ["<all_urls>"]
+    }
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ]
+}
